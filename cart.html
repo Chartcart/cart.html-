@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - ChartCart Store</title>
+    <style>
+        :root { --primary: #25D366; --dark: #222; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f8f9fa; text-align: center; }
+
+        /* Navigation */
+        nav { background: var(--dark); padding: 15px; display: flex; justify-content: center; gap: 15px; }
+        nav a { color: white; text-decoration: none; font-weight: 600; padding: 8px 15px; border-radius: 5px; }
+        nav a.active { background: var(--primary); }
+
+        /* Cart Styling */
+        .cart-container { max-width: 600px; margin: 50px auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+        .cart-empty-icon { font-size: 50px; margin-bottom: 20px; }
+        
+        .product-list { text-align: left; margin: 20px 0; border-top: 1px solid #eee; padding-top: 20px; }
+        .cart-item { display: flex; justify-content: space-between; margin-bottom: 15px; background: #f9f9f9; padding: 10px; border-radius: 8px; }
+
+        .checkout-btn { 
+            display: block; width: 100%; padding: 15px; background: var(--primary); color: white; 
+            text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 18px; margin-top: 20px;
+        }
+        
+        .price-total { font-size: 20px; font-weight: bold; color: #222; margin-top: 20px; border-top: 2px solid #eee; padding-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html" class="active">Cart</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="cart-container">
+        <div class="cart-empty-icon">🛒</div>
+        <h1>Your Shopping Cart</h1>
+        
+        <div class="product-list">
+            <div class="cart-item">
+                <span>Premium Cotton T-Shirt (x1)</span>
+                <b>₹499</b>
+            </div>
+            <div class="cart-item">
+                <span>Smart Digital Watch (x1)</span>
+                <b>₹1,299</b>
+            </div>
+            
+            <div class="price-total">
+                Total Amount: ₹1,798
+            </div>
+        </div>
+
+        <p>Order place karne ke liye WhatsApp par details bhejein.</p>
+        
+        <a href="https://wa.me/919931203143?text=Hello! I want to confirm my order: 1x T-Shirt, 1x Watch. Total: ₹1798" class="checkout-btn">
+            Confirm Order on WhatsApp
+        </a>
+    </div>
+
+    <script>
+        // Yahan future mein hum JavaScript add karenge 
+        // jo 'Add to Cart' button ko sach mein kaam karwayega.
+    </script>
+
+</body>
+</html>
